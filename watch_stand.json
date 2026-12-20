@@ -1,14 +1,14 @@
 {
-  "datum": "2026-12-20 07:30",
+  "datum": "2026-12-20 14:00",
   "letzter": {
     "github_sterne": 2,
     "github_forks": 0,
     "github_follower": 15,
     "release_downloads": 3,
     "hf_modelle": 16,
-    "hf_downloads": 6163,
+    "hf_downloads": 6123,
     "hf_likes": 8,
-    "hf_dataset_downloads": 248,
+    "hf_dataset_downloads": 247,
     "bsky_follower": 51,
     "bsky_posts": 4,
     "status_Website": 200,
