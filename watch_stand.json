@@ -1,22 +1,22 @@
 {
-  "datum": "2026-12-29 09:00",
+  "datum": "2026-12-29 21:01",
   "letzter": {
     "github_sterne": 2,
     "github_forks": 0,
     "github_follower": 17,
     "release_downloads": 3,
     "hf_modelle": 17,
-    "hf_downloads": 4073,
+    "hf_downloads": 4000,
     "hf_likes": 8,
-    "hf_dataset_downloads": 452,
+    "hf_dataset_downloads": 477,
     "bsky_follower": 53,
-    "bsky_posts": 10,
+    "bsky_posts": 11,
     "status_Website": 200,
     "status_HF-Modell": 200,
     "status_HF-Chat": 200,
     "status_HF-API": 200,
     "status_HF-Translate": 200,
     "status_GitHub": 200,
-    "gh_api_rest": 50
+    "gh_api_rest": 57
   }
 }
